@@ -55,6 +55,6 @@
 - Preserve original source datasets.
 - Make cleaning steps reproducible.
 - Validate calculations against source data.
-- Distinguish statistical significance from observed differences.
+- Distinguish statistical significance frsqlom observed differences.
 - Document assumptions and limitations.
 - Keep commit history genuine and traceable.
