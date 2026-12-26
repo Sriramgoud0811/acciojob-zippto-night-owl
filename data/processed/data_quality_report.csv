@@ -1,0 +1,12 @@
+Dataset,Issue,Affected_Rows,Action
+Orders,Duplicate order IDs,3702,"Deduplicated by order_id, preferring app records"
+Orders,Inconsistent city names,1794,Standardized city aliases and capitalization
+Orders,UTC timestamps,102224,Converted legacy_pos UTC timestamps to IST
+Orders,Test transactions,900,Excluded remaining test rows after deduplication
+Orders,Refund transactions,10005,Retained negative GMV and linked to original orders
+Orders,Missing delivered_minutes,18666,Preserved nulls for cancelled and refund records
+Customers,Missing values or duplicate customer IDs,0,Validated all 42000 customer records
+Stores,Missing values or duplicate store IDs,0,Validated all 28 store records
+Riders,Missing values or duplicate rider IDs,0,Validated all 240 rider records
+Experiment Assignment,Duplicate customer assignments,0,Validated 42000 unique customer assignments
+Hourly Rider Costs,Missing or duplicate hours,0,Validated all 24 hourly cost records
