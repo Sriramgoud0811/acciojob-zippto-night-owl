@@ -1,0 +1,17 @@
+# Zippto Night Owl - Python 3.11 (notebooks were saved with 3.11.9)
+# Data cleaning and analysis
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.11,<2
+
+# Visualization
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+
+# MySQL access (Zippto_Night_Owl_Business_Insights.ipynb)
+SQLAlchemy>=2.0,<3
+PyMySQL[rsa]>=1.1,<2
+
+# Running the notebooks
+notebook>=7,<8
+ipykernel>=6,<8
